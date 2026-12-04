@@ -24,8 +24,14 @@ import app.morphe.extension.shared.requests.Requester;
 @SuppressWarnings("unused")
 public class ListenBrainz {
     public static final String DEFAULT_BASE_URL = "https://api.listenbrainz.org/";
-    private static final String USER_AGENT = "Morphe/" + Utils.getPatchesReleaseVersion() + " (YTMusic/" + Utils.getAppVersionName() + ")";
-    private static final String CLIENT_VERSION = Utils.getPatchesReleaseVersion();
+
+    private static String getUserAgent() {
+        return "Morphe/" + Utils.getPatchesReleaseVersion() + " (YTMusic/" + Utils.getAppVersionName() + ")";
+    }
+
+    private static String getClientVersion() {
+        return Utils.getPatchesReleaseVersion();
+    }
 
     /**
      * Returns the configured ListenBrainz API base URL, normalized with a trailing slash.
@@ -77,7 +83,7 @@ public class ListenBrainz {
         }
         HttpURLConnection conn = Requester.openConnection(getBaseUrl() + "1/validate-token");
         conn.setRequestMethod("GET");
-        conn.setRequestProperty("User-Agent", USER_AGENT);
+        conn.setRequestProperty("User-Agent", getUserAgent());
         conn.setRequestProperty("Authorization", "Token " + token);
         conn.setConnectTimeout(10000);
         conn.setReadTimeout(10000);
@@ -182,7 +188,7 @@ public class ListenBrainz {
             info.put("origin_url", "https://music.youtube.com/watch?v=" + songId);
         }
         info.put("submission_client", "Morphe");
-        info.put("submission_client_version", CLIENT_VERSION);
+        info.put("submission_client_version", getClientVersion());
         
         metadata.put("additional_info", info);
         return metadata;
@@ -194,7 +200,7 @@ public class ListenBrainz {
 
         HttpURLConnection conn = Requester.openConnection(getBaseUrl() + path);
         conn.setRequestMethod("POST");
-        conn.setRequestProperty("User-Agent", USER_AGENT);
+        conn.setRequestProperty("User-Agent", getUserAgent());
         conn.setRequestProperty("Authorization", "Token " + token);
         conn.setRequestProperty("Content-Type", "application/json");
         conn.setFixedLengthStreamingMode(jsonBodyBytes.length);
