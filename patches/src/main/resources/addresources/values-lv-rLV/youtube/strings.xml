@@ -668,6 +668,7 @@ Jānorāda subtitru sīkfaili"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Rādīt titrus attēlā attēlā</string>
   <string name="morphe_copy_transcript_title">Kopēt transkriptu</string>
+  <string name="morphe_copy_transcript_summary">Pievieno pogu transkriptu panelei, kas kopē transkriptu tajā valodā, kurā panele tiek atvērta. Lai mainītu kopēšanas iespējas un valodu, ilgi nospiediet pogu</string>
   <string name="morphe_copy_transcript_copied">Transkripcija kopēta starpliktuvē</string>
   <string name="morphe_copy_transcript_empty">Transkripcija nav pieejama</string>
   <string name="morphe_copy_transcript_error">Neizdevās kopēt transkripciju</string>
@@ -677,6 +678,8 @@ Jānorāda subtitru sīkfaili"</string>
   <string name="morphe_copy_transcript_timestamps_summary">Katra kopētas transkripcijas rinda sākas ar tās laika zīmi</string>
   <string name="morphe_copy_transcript_chapters_title">Iekļaut nodaļas</string>
   <string name="morphe_copy_transcript_chapters_summary">Kopētajam transkriptam pirms rindām ir norādīts katras nodaļas nosaukums</string>
+  <string name="morphe_copy_transcript_language_title">Valoda</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (automātiski ģenerēts)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Preferredtā subtitru valoda</string>
   <string name="morphe_preferred_caption_language_summary">Katrajam video automātiski izvēlas titru valodu</string>

@@ -668,6 +668,7 @@ Os 'cookies de legenda' devem ser fornecidos"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Mostrar legendas em modo picture-in-picture</string>
   <string name="morphe_copy_transcript_title">Copiar transcrição</string>
+  <string name="morphe_copy_transcript_summary">Adiciona um botão ao painel de transcrição que copia a transcrição no idioma em que o painel é aberto. Pressione e segure o botão para alterar as opções e o idioma de uma cópia</string>
   <string name="morphe_copy_transcript_copied">Transcrição copiada para a área de transferência</string>
   <string name="morphe_copy_transcript_empty">Nenhuma transcrição disponível</string>
   <string name="morphe_copy_transcript_error">Não foi possível copiar a transcrição</string>
@@ -678,6 +679,7 @@ Os 'cookies de legenda' devem ser fornecidos"</string>
   <string name="morphe_copy_transcript_chapters_title">Incluir capítulos</string>
   <string name="morphe_copy_transcript_chapters_summary">Uma transcrição copiada contém o título de cada capítulo antes de suas linhas</string>
   <string name="morphe_copy_transcript_language_title">Idioma</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (gerado automaticamente)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Idioma de legenda preferido</string>
   <string name="morphe_preferred_caption_language_summary">Seleciona automaticamente um idioma de legenda para cada vídeo</string>

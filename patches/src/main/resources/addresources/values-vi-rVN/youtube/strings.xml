@@ -668,6 +668,7 @@ Cần thiết lập \"Cookie phụ đề\""</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Hiển thị phụ đề trong chế độ hình ảnh trong hình</string>
   <string name="morphe_copy_transcript_title">Sao chép bản chép lời</string>
+  <string name="morphe_copy_transcript_summary">Thêm một nút vào bảng bản chép lời để sao chép bản chép lời bằng ngôn ngữ mà bảng mở ra. Nhấn giữ nút để thay đổi các tùy chọn và ngôn ngữ của một bản sao</string>
   <string name="morphe_copy_transcript_copied">Đã sao chép bản chép lời vào bảng nhớ tạm</string>
   <string name="morphe_copy_transcript_empty">Không có sẵn bản chép lời</string>
   <string name="morphe_copy_transcript_error">Không thể sao chép bản chép lời</string>
@@ -677,6 +678,8 @@ Cần thiết lập \"Cookie phụ đề\""</string>
   <string name="morphe_copy_transcript_timestamps_summary">Mỗi dòng của bản chép lời được sao chép đều bắt đầu bằng mốc thời gian của nó</string>
   <string name="morphe_copy_transcript_chapters_title">Bao gồm các chương</string>
   <string name="morphe_copy_transcript_chapters_summary">Bản chép lời được sao chép sẽ có tiêu đề của mỗi chương trước các dòng tương ứng</string>
+  <string name="morphe_copy_transcript_language_title">Ngôn ngữ</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (tự động tạo)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Ngôn ngữ phụ đề ưu tiên</string>
   <string name="morphe_preferred_caption_language_summary">Tự động chọn ngôn ngữ phụ đề cho mỗi video</string>

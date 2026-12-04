@@ -668,6 +668,7 @@ Les 'Cookies des sous-titres' doivent être fournis"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Afficher les sous-titres en mode image dans l\'image</string>
   <string name="morphe_copy_transcript_title">Copier la transcription</string>
+  <string name="morphe_copy_transcript_summary">Ajoute un bouton dans le panneau de transcription pour copier la transcription dans la langue utilisée à l\'ouverture du panneau. Appuyez longuement sur le bouton pour modifier les options et la langue de la copie</string>
   <string name="morphe_copy_transcript_copied">Transcription copiée dans le presse-papiers</string>
   <string name="morphe_copy_transcript_empty">Aucune transcription disponible</string>
   <string name="morphe_copy_transcript_error">Impossible de copier la transcription</string>
@@ -678,6 +679,7 @@ Les 'Cookies des sous-titres' doivent être fournis"</string>
   <string name="morphe_copy_transcript_chapters_title">Inclure les chapitres</string>
   <string name="morphe_copy_transcript_chapters_summary">Une transcription copiée comporte le titre de chaque chapitre avant ses lignes</string>
   <string name="morphe_copy_transcript_language_title">Langue</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (généré automatiquement)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Langue préférée des sous-titres</string>
   <string name="morphe_preferred_caption_language_summary">Sélectionne automatiquement une langue de sous-titrage pour chaque vidéo</string>

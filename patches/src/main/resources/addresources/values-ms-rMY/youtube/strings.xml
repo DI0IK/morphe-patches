@@ -668,6 +668,7 @@ Untuk mengakses Tetapan, dayakan butang Tetapan melalui Navigasi â†’ Bar alat â†
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Tunjukkan kapsyen dalam gambar-dalam-gambar</string>
   <string name="morphe_copy_transcript_title">Salin transkrip</string>
+  <string name="morphe_copy_transcript_summary">Menambah butang ke panel transkrip yang menyalin transkrip dalam bahasa yang digunakan semasa panel dibuka. Tekan lama butang tersebut untuk menukar pilihan dan bahasa bagi satu salinan</string>
   <string name="morphe_copy_transcript_copied">Transkrip disalin ke papan keratan</string>
   <string name="morphe_copy_transcript_empty">Tiada transkrip tersedia</string>
   <string name="morphe_copy_transcript_error">Tidak dapat menyalin transkrip</string>
@@ -677,6 +678,8 @@ Untuk mengakses Tetapan, dayakan butang Tetapan melalui Navigasi â†’ Bar alat â†
   <string name="morphe_copy_transcript_timestamps_summary">Setiap baris transkrip yang disalin bermula dengan masanya</string>
   <string name="morphe_copy_transcript_chapters_title">Sertakan bab</string>
   <string name="morphe_copy_transcript_chapters_summary">Transkrip yang disalin mempunyai tajuk setiap bab sebelum barisnya</string>
+  <string name="morphe_copy_transcript_language_title">Bahasa</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (dijana secara automatik)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Bahasa sari kata pilihan</string>
   <string name="morphe_preferred_caption_language_summary">Memilih bahasa sari kata secara automatik untuk setiap video</string>

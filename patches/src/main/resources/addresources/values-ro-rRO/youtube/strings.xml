@@ -668,6 +668,7 @@ Trebuie furnizate „Cookie-uri pentru subtitrări”"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Arată subtitrările în picture-in-picture</string>
   <string name="morphe_copy_transcript_title">Copiază transcrierea</string>
+  <string name="morphe_copy_transcript_summary">Adaugă un buton în panoul de transcriere care copiază transcrierea în limba în care se deschide panoul. Apasă lung butonul pentru a schimba opțiunile și limba unei singure copii</string>
   <string name="morphe_copy_transcript_copied">Transcriere copiată în clipboard</string>
   <string name="morphe_copy_transcript_empty">Nicio transcriere disponibilă</string>
   <string name="morphe_copy_transcript_error">Nu s-a putut copia transcrierea</string>
@@ -677,6 +678,8 @@ Trebuie furnizate „Cookie-uri pentru subtitrări”"</string>
   <string name="morphe_copy_transcript_timestamps_summary">Fiecare linie a unei transcrieri copiate începe cu marcajul temporal</string>
   <string name="morphe_copy_transcript_chapters_title">Include capitolele</string>
   <string name="morphe_copy_transcript_chapters_summary">O transcriere copiată are titlul fiecărui capitol înainte de liniile sale</string>
+  <string name="morphe_copy_transcript_language_title">Limbă</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (generat automat)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Limba preferată pentru subtitrări</string>
   <string name="morphe_preferred_caption_language_summary">Selectează automat o limbă de subtitrare pentru fiecare videoclip</string>

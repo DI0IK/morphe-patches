@@ -668,6 +668,7 @@ Second \"item\" text"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Прикажи титлови во слика-во-слика</string>
   <string name="morphe_copy_transcript_title">Копирај го транскриптом</string>
+  <string name="morphe_copy_transcript_summary">Додава копче во панелот за транскрипт кое го копира транскриптот на јазикот на кој се отвора панелот. Долго притиснете го копчето за да ги промените опциите и јазикот на едно копирање</string>
   <string name="morphe_copy_transcript_copied">Транскриптот е копиран во клипбордот</string>
   <string name="morphe_copy_transcript_empty">Нема достапен транскрипт</string>
   <string name="morphe_copy_transcript_error">Транскриптот не може да се копира</string>
@@ -677,6 +678,8 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_timestamps_summary">Секоја линија од копираниот транскрипт започнува со неговото време</string>
   <string name="morphe_copy_transcript_chapters_title">Вклучи поглавја</string>
   <string name="morphe_copy_transcript_chapters_summary">Копираниот транскрипт ја има насловот на секое поглавје пред неговите линии</string>
+  <string name="morphe_copy_transcript_language_title">Јазик</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (автоматички генерирано)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Препочитан јазик за титлови</string>
   <string name="morphe_preferred_caption_language_summary">Автоматски избира јазик за титлови за секое видео</string>

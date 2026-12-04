@@ -668,6 +668,7 @@ Za dostop do nastavitev omogočite gumb Nastavitve prek Navigacija → Orodna vr
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Prikaži podnapise v načinu slika v sliki</string>
   <string name="morphe_copy_transcript_title">Kopiraj prepis</string>
+  <string name="morphe_copy_transcript_summary">K panelu s prepisom doda gumb, ki kopira prepis v jeziku, v katerem se panel odpre. Z dolgim pritiskom na gumb spremenite možnosti in jezik ene kopije</string>
   <string name="morphe_copy_transcript_copied">Prepis je kopiran v odložišče</string>
   <string name="morphe_copy_transcript_empty">Prepis ni na voljo</string>
   <string name="morphe_copy_transcript_error">Prepisa ni bilo mogoče kopirati</string>
@@ -677,6 +678,8 @@ Za dostop do nastavitev omogočite gumb Nastavitve prek Navigacija → Orodna vr
   <string name="morphe_copy_transcript_timestamps_summary">Vsaka vrstica kopiranega prepisa se začne z časovnim žigom</string>
   <string name="morphe_copy_transcript_chapters_title">Vključi poglavja</string>
   <string name="morphe_copy_transcript_chapters_summary">Kopiran prepis ima naslov vsakega poglavja pred njegovimi vrsticami</string>
+  <string name="morphe_copy_transcript_language_title">Jezik</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (avtomatsko generirano)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Prednostni jezik podnaslovov</string>
   <string name="morphe_preferred_caption_language_summary">Za vsak videoposnetek samodejno izbere jezik podnaslovov</string>

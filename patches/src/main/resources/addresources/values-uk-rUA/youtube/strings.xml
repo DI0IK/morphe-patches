@@ -668,6 +668,7 @@ Second \"item\" text"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Показувати субтитри в режимі \"Картинка в картинці\"</string>
   <string name="morphe_copy_transcript_title">Копіювати транскрипт</string>
+  <string name="morphe_copy_transcript_summary">Додає кнопку на панель транскрипту, яка копіює транскрипт мовою, якою відкривається панель. Тримайте кнопку, щоб змінити параметри та мову копіювання</string>
   <string name="morphe_copy_transcript_copied">Транскрипт скопійовано в буфер обміну</string>
   <string name="morphe_copy_transcript_empty">Транскрипт недоступний</string>
   <string name="morphe_copy_transcript_error">Не вдалося скопіювати транскрипт</string>
@@ -678,6 +679,7 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_chapters_title">Додати розділи</string>
   <string name="morphe_copy_transcript_chapters_summary">У копію транскрипту перед рядками кожного розділу додається його назва</string>
   <string name="morphe_copy_transcript_language_title">Мова</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (автоматично згенероване)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Бажана мова субтитрів</string>
   <string name="morphe_preferred_caption_language_summary">Автоматично вибирає мову субтитрів для кожного відео</string>

@@ -668,6 +668,7 @@ Divê 'Caption cookies' bêne dayîn."</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Binnivîsan di picture-in-picture de nîşan bide</string>
   <string name="morphe_copy_transcript_title">Kopîkirina transkriptê</string>
+  <string name="morphe_copy_transcript_summary">Bişkokeyekê li panela transkrîptê zêde dike ku transkrîptê bi zimanê ku panel pê vedibe kopî dike. Ji bo guhertina vebijark û zimanê kopiyekê, bi dirêjî li bişkokeyê bitikîne</string>
   <string name="morphe_copy_transcript_copied">Transcript ser clipboardê hate kopîkirin</string>
   <string name="morphe_copy_transcript_empty">Tu transcript tune ne</string>
   <string name="morphe_copy_transcript_error">Transcript nehatiye kopîkirin</string>
@@ -677,6 +678,8 @@ Divê 'Caption cookies' bêne dayîn."</string>
   <string name="morphe_copy_transcript_timestamps_summary">Her rêzeka transcriptê ya kopîkirî bi demê xwe dest pê dike</string>
   <string name="morphe_copy_transcript_chapters_title">Beşên beşên bishînin</string>
   <string name="morphe_copy_transcript_chapters_summary">Transkriptê kopyakirî, berî rêzên xwe navê her beşekî hildigire</string>
+  <string name="morphe_copy_transcript_language_title">Ziman</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (bixweber hatiye çêkirin)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Zimanê nivîsên jêhatî</string>
   <string name="morphe_preferred_caption_language_summary">Ji bo her vîdyoyekî bi awayekî otomatîk zimanê nivîsan dibijêre</string>

@@ -679,6 +679,7 @@ Konfigurazioa atzitzeko, gaitu Konfigurazio botoia Nabigazioa â†’ Tresna-barra â
   <string name="morphe_copy_transcript_chapters_title">Inklitu kapituluak</string>
   <string name="morphe_copy_transcript_chapters_summary">Kopiatu zen transkripzioak kapitulu bakoitzaren izenburua dauka bere lerroen aurretik</string>
   <string name="morphe_copy_transcript_language_title">Hizkuntza</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (automatikoki sortua)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Hobetsitako azpitituluen hizkuntza</string>
   <string name="morphe_preferred_caption_language_summary">Automatikoki aukeratzen du azpititulu hizkuntza bat bideo bakoitzeko</string>

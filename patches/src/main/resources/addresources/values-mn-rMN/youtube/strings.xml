@@ -668,6 +668,7 @@ Second \"item\" text"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Дүрсэн зураг доторх хадмал гарчгийг харуулах</string>
   <string name="morphe_copy_transcript_title">Тэмдэглэлийг хуулах</string>
+  <string name="morphe_copy_transcript_summary">Тэмдэглэлийн хэсэг нээгдсэн хэлээр тэмдэглэлийг хуулдаг товчийг нэмнэ. Товчлуур дээр удаан дарж хуулбарын сонголт болон хэлийг өөрчилнө</string>
   <string name="morphe_copy_transcript_copied">Транскрипт хуулах самбарт хуулагдлаа</string>
   <string name="morphe_copy_transcript_empty">Боломжтой транскрипт байхгүй байна</string>
   <string name="morphe_copy_transcript_error">Транскриптыг хуулж чадсангүй</string>
@@ -677,6 +678,8 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_timestamps_summary">Хуулсан транскриптын мөр бүр цаг хугацаагаараа эхэлнэ</string>
   <string name="morphe_copy_transcript_chapters_title">Бүлгүүдийг багтаах</string>
   <string name="morphe_copy_transcript_chapters_summary">Хуулбарласан хэвлэлд бүлэг бүрийн гарчиг мөрүүдийнх нь өмнө байрлана</string>
+  <string name="morphe_copy_transcript_language_title">Хэл</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (автоматаар үүсгэсэн)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Тохиромжтой хадмал орчуулгын хэл</string>
   <string name="morphe_preferred_caption_language_summary">Бичлэг бүрт хадмал орчуулгын хэлийг автоматаар сонгоно</string>

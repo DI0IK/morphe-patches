@@ -679,6 +679,7 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_chapters_title">ምዕራፎችን አካትት</string>
   <string name="morphe_copy_transcript_chapters_summary">የተቀዳ ትራንስክሪፕት ከመስመሮቹ በፊት የየምዕራፉን ርዕስ ይይዛል</string>
   <string name="morphe_copy_transcript_language_title">ቋንቋ</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (በራስ-ሰር የተፈጠረ)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">የሚመረጥ የግርጌ ጽሁፍ ቋንቋ</string>
   <string name="morphe_preferred_caption_language_summary">ለእያንዳንዱ ቪዲዮ የግርጌ ጽሁፍ ቋንቋን በራስ-ሰር ይመርጣል</string>

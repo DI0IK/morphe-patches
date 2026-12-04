@@ -668,6 +668,7 @@ Til að opna stillingar skaltu virkja stillingahnappinn undir Leiðsaga → Tæk
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Sýna texta í mynd-í-mynd</string>
   <string name="morphe_copy_transcript_title">Afrita texta</string>
+  <string name="morphe_copy_transcript_summary">Býr til hnapp í franskriftarhlutanum sem efldir franskriftina á þeim tungumáli sem hlutanum er opnað í. Ýttu lengi á hnappinn til að breyta valkostum og tungumáli einnar afritunar</string>
   <string name="morphe_copy_transcript_copied">Texti afritaður á klippiborðið</string>
   <string name="morphe_copy_transcript_empty">Enginn texti tiltækur</string>
   <string name="morphe_copy_transcript_error">Gat ekki afritað texta</string>
@@ -677,6 +678,8 @@ Til að opna stillingar skaltu virkja stillingahnappinn undir Leiðsaga → Tæk
   <string name="morphe_copy_transcript_timestamps_summary">Hver lína í afrituðum texta byrjar á tímasetningu</string>
   <string name="morphe_copy_transcript_chapters_title">Koma með kafla</string>
   <string name="morphe_copy_transcript_chapters_summary">Afritað textakopy hefur titil hvers kafla fyrir línurnar</string>
+  <string name="morphe_copy_transcript_language_title">Tungumál</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (sjálfvirkt búið til)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Valið skjátextamál</string>
   <string name="morphe_preferred_caption_language_summary">Velur sjálfkrafa tungumál fyrir texta í hverju myndbandi</string>

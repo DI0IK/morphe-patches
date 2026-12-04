@@ -668,6 +668,7 @@ Kumele kunikezwe ama-'Caption cookies'"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Khombisa imibhalo efanekisayo ku-picture-in-picture</string>
   <string name="morphe_copy_transcript_title">Kopisha imibhalo</string>
+  <string name="morphe_copy_transcript_summary">Yengeza inkinobho ephandle kwephaneli yencwadi yokubhala ekopisha incwadi yokubhala olimini ivulwa ngalo iphaneli. Cindezela inkinobho isikhathi eside ukuze ushintshe izinketho nolimi lokukopisha kakhulu okukodwa</string>
   <string name="morphe_copy_transcript_copied">I-transcript ikopiwe e-clipboard</string>
   <string name="morphe_copy_transcript_empty">Ayikho i-transcript etholakalayo</string>
   <string name="morphe_copy_transcript_error">Kukwazekile ukukopisha i-transcript</string>
@@ -677,6 +678,8 @@ Kumele kunikezwe ama-'Caption cookies'"</string>
   <string name="morphe_copy_transcript_timestamps_summary">Umline yoholo lwe-transcript elikopiwe iqala ngesikhathi sayo</string>
   <string name="morphe_copy_transcript_chapters_title">Faka izahluko</string>
   <string name="morphe_copy_transcript_chapters_summary">Umibhalo okopishwe unesihloko saso sonke isahluko ngaphambi kwemigqa yaso</string>
+  <string name="morphe_copy_transcript_language_title">Ulimi</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (ukuzenzakalelayo)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Ulimi lwezincazelo olukhethile</string>
   <string name="morphe_preferred_caption_language_summary">Ukhetha ngokuzenzakalela ulimi lwezincazelo lwevidiyo ngasinye</string>

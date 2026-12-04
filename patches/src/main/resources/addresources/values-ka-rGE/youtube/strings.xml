@@ -668,6 +668,7 @@ Second \"item\" text"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">სუბტიტრების ჩვენება სურათში-სურათის რეჟიმში</string>
   <string name="morphe_copy_transcript_title">ტრანსკრიპტის კოპირება</string>
+  <string name="morphe_copy_transcript_summary">ამატებს ღილაკს ტრანსკრიპტის პანელზე, რომელიც აკოპირებს ტრანსკრიპტს იმ ენაზე, რომლითაც პანელი იხსნება. ღილაკზე გრძელად დაჭერით შეცვალეთ ერთი ასლის ოფციები და ენა</string>
   <string name="morphe_copy_transcript_copied">ტრანსკრიპტი დაკოპირდა ბუფერში</string>
   <string name="morphe_copy_transcript_empty">ტრანსკრიპტი ხელმისაწვდომი არ არის</string>
   <string name="morphe_copy_transcript_error">ტრანსკრიპტის კოპირება ვერ მოხერხდა</string>
@@ -677,6 +678,8 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_timestamps_summary">გკოპირებული ტრანსკრიპტის თითოეული ხაზი იწყება მისი დროით</string>
   <string name="morphe_copy_transcript_chapters_title">თავების ჩართვა</string>
   <string name="morphe_copy_transcript_chapters_summary">გკოპირებულ ტრანსკრიპტს თითოეული თავის სათაური ახლავს შესაბამის სტრიქონებს</string>
+  <string name="morphe_copy_transcript_language_title">ენა</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (ავტომატურად გენერირებული)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">სუბტიტრების სასურველი ენა</string>
   <string name="morphe_preferred_caption_language_summary">ავტომატურად ირჩევს სუბტიტრების ენას თითოეული ვიდეოსთვის</string>

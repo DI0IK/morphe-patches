@@ -679,6 +679,7 @@ Om Instellings te open, aktiveer die Instellings-knoppie via Navigasie $\rightar
   <string name="morphe_copy_transcript_chapters_title">Sluit hoofstukke in</string>
   <string name="morphe_copy_transcript_chapters_summary">\'n Gekopieerde transkripsie het die titel van elke hoofstuk voor sy lyne</string>
   <string name="morphe_copy_transcript_language_title">Taal</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (outomaties gegenereer)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Voorkeur ondertiteltaal</string>
   <string name="morphe_preferred_caption_language_summary">Selekteer outomaties \'n ondertitelingspraak vir elke video</string>

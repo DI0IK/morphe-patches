@@ -668,6 +668,7 @@ Second \"item\" text"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Показване на надписи в режим „картина в картина“</string>
   <string name="morphe_copy_transcript_title">Копиране на транскрипцията</string>
+  <string name="morphe_copy_transcript_summary">Добавя бутон към панела с транскрипцията, който копира транскрипцията на езика, на който се отваря панелът. Задръжте бутона, за да промените опциите и езика на едно копие</string>
   <string name="morphe_copy_transcript_copied">Транскрипцията е копирана в клипборда</string>
   <string name="morphe_copy_transcript_empty">Няма налична транскрипция</string>
   <string name="morphe_copy_transcript_error">Транскрипцията не можа да бъде копирана</string>
@@ -677,6 +678,8 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_timestamps_summary">Всеки ред от копираната транскрипция започва с времево menandване</string>
   <string name="morphe_copy_transcript_chapters_title">Включване на глави</string>
   <string name="morphe_copy_transcript_chapters_summary">Копираният транскрипт съдържа заглавието на всяка глава преди съответните редове</string>
+  <string name="morphe_copy_transcript_language_title">Език</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (автоматично генерирано)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Предпочитан език за субтитри</string>
   <string name="morphe_preferred_caption_language_summary">Автоматично избира език за субтитрите на всяко видео</string>

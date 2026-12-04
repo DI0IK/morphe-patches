@@ -668,6 +668,7 @@ Second \"item\" text"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">پیشاندانی سەردێڕەکان لە وێنە-لە-ناو-وێنەدا</string>
   <string name="morphe_copy_transcript_title">کۆپیکردنی دەقی نووسراو</string>
+  <string name="morphe_copy_transcript_summary">دوگمەیەک زیاد دەکات بۆ پانێڵی تەرجەمەی دەق کە تەرجەمەی دەقەکە بەو زمانەی کە پانێڵەکە پێ دەکرێتەوە کۆپی دەکات. بۆ گۆڕینی بژاردەکان و زمانی کۆپییەک، دوگمەکە بۆ ماوەیەک فشار بدە</string>
   <string name="morphe_copy_transcript_copied">دەقەکە کۆپی کرا بۆ ڕوونووسگە</string>
   <string name="morphe_copy_transcript_empty">هیچ دەقێک بەردەست نییە</string>
   <string name="morphe_copy_transcript_error">نەتوانرا دەقەکە کۆپی بکرێت</string>
@@ -677,6 +678,8 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_timestamps_summary">هەر دێڕێکی دەقێکی کۆپی کراو بە کاتەکانی دەست پێ دەکات</string>
   <string name="morphe_copy_transcript_chapters_title">بەشەکان ببەستە</string>
   <string name="morphe_copy_transcript_chapters_summary">تێپەڕی کۆپیکراوەکە ناونیشانی هەر بەشێکی پێش هێڵەکانی دەبێت</string>
+  <string name="morphe_copy_transcript_language_title">زمان</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (بە شێوەیەکی ئۆتۆماتیکی دروستکراوە)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">زمانی ژێرنووسی دڵخواز</string>
   <string name="morphe_preferred_caption_language_summary">بەکارهێنانی زمانی ژێرنووس بە شێوەی ئۆتۆماتیکی بۆ هەر ڤیدیۆیەک</string>

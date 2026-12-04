@@ -668,6 +668,7 @@ Ayarlara erişmek için, Ayarlar düğmesini şuradan etkinleştirin: Gezinti �
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Resim içinde resim modunda altyazıları göster</string>
   <string name="morphe_copy_transcript_title">Transkripti kopyala</string>
+  <string name="morphe_copy_transcript_summary">Transkript paneline, panelin açıldığı dildeki transkripti kopyalayan bir düğme ekler. Tek bir kopyanın seçeneklerini ve dilini değiştirmek için düğmeye uzun basın</string>
   <string name="morphe_copy_transcript_copied">Transkript panoya kopyalandı</string>
   <string name="morphe_copy_transcript_empty">Transkript mevcut değil</string>
   <string name="morphe_copy_transcript_error">Transkript kopyalanamadı</string>
@@ -678,6 +679,7 @@ Ayarlara erişmek için, Ayarlar düğmesini şuradan etkinleştirin: Gezinti �
   <string name="morphe_copy_transcript_chapters_title">Bölümleri dahil et</string>
   <string name="morphe_copy_transcript_chapters_summary">Kopyalanan bir transkript, satırlarından önce her bölümün başlığını içerir</string>
   <string name="morphe_copy_transcript_language_title">Dil</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (otomatik oluşturuldu)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Tercih edilen altyazı dili</string>
   <string name="morphe_preferred_caption_language_summary">Her video için otomatik olarak bir altyazı dili seçer</string>

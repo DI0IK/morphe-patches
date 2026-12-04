@@ -668,6 +668,7 @@ Turi būti pateikti „Subtitrų slapukai“"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Rodyti antraštes vaizdo režime „vaizdas už vaizdo“</string>
   <string name="morphe_copy_transcript_title">Kopijuoti transkriptą</string>
+  <string name="morphe_copy_transcript_summary">Prideda mygtuką į transkripcijos skiltį, kuris nukopijuoja transkripciją tuo kalba, kuria atsidaro skiltis. Ilgai paspauskite mygtuką, kad pakeistumėte kopijavimo parinktis ir kalbą</string>
   <string name="morphe_copy_transcript_copied">Transkriptas nukopijuotas į iškarpinę</string>
   <string name="morphe_copy_transcript_empty">Transkriptas nepasiekiamas</string>
   <string name="morphe_copy_transcript_error">Nepavyko nukopijuoti transkripto</string>
@@ -677,6 +678,8 @@ Turi būti pateikti „Subtitrų slapukai“"</string>
   <string name="morphe_copy_transcript_timestamps_summary">Kiekviena nukopijuoto transkripto eilutė prasideda laiko žyma</string>
   <string name="morphe_copy_transcript_chapters_title">Įtraukti skyriaus</string>
   <string name="morphe_copy_transcript_chapters_summary">Nukopijuotas transkriptas turi kiekvieno skyriaus pavadinimą prieš jo eilutes</string>
+  <string name="morphe_copy_transcript_language_title">Kalba</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (automatiškai sugeneruota)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Kirmaujama subtitrų kalba</string>
   <string name="morphe_preferred_caption_language_summary">Kiekvienam vaizdo įrašui automatiškai pasirenka subtitrų kalbą</string>

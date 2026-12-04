@@ -158,7 +158,7 @@ Fillteán easpórtála: %s"</string>
   <string name="morphe_music_hide_get_premium_label_title">Folaigh an lipéad \'Faigh Ceoil Préimhe\'</string>
   <string name="morphe_music_hide_music_premium_promotions_title">Folaigh ardú céime Music Premium</string>
   <!-- layout.hide.general.hideLayoutComponentsPatch -->
-  <string name="morphe_music_hide_ask_for_music_shelf_title">Folaigh seilf \'Iarr ceol\'</string>
+  <string name="morphe_music_hide_ask_for_music_shelf_title">Folaigh an tseilf \'Iarr ceol\'</string>
   <string name="morphe_music_hide_podcast_episode_download_button_summary">Folaíonn an cnaipe Íoslódáil i seó podchraolta</string>
   <string name="morphe_music_hide_explore_shelf_title">Folaigh an seilf Iniúchta</string>
   <string name="morphe_music_hide_filter_bar_title">Folaigh barra scagaire</string>
@@ -280,8 +280,8 @@ Má chuirtear croschéimniú ar sos chun féachaint ar fhíseán ceoil, d'fhéad
   <string name="morphe_music_ab_loop_toast_end">Socraíodh deireadh an lúba go dtí %s</string>
   <string name="morphe_music_ab_loop_toast_cleared">Lúb glanta</string>
   <!-- interaction.automaticmix.noAutomaticMixPatch -->
-  <string name="morphe_music_no_automatic_mix_title">Gan meascán uathoibríoch</string>
-  <string name="morphe_music_no_automatic_mix_summary">Seinneann amháin amháin amháin in ionad meascán a thosú. Seinneálann an meascán ina dhiaidh amháin má tá uatho-shealladh ionsaí</string>
+  <string name="morphe_music_no_automatic_mix_title">Gan mheascadh uathoibríoch</string>
+  <string name="morphe_music_no_automatic_mix_summary">Seinntear amhrán amháin ina aonar in áit tús a chur le meascán. Ní sheinnfear an meascán ina dhiaidh sin ach amháin má tá an seinm uathoibríoch casta air.</string>
   <!-- interaction.playlisttracktap.playlistTrackTapPatch -->
   <string name="morphe_music_playlist_track_tap_action_title">Gníomh sconna ar rian seinmliosta</string>
   <string name="morphe_music_playlist_track_tap_action_entry_default">Seinn an seinmliosta</string>
@@ -1086,15 +1086,15 @@ Chun é a choinneáil ag obair le linn athsheinm chúlra, socraigh úsáid ceall
   <string name="morphe_music_audio_video_switch_current_picture">Taispeáin físeán reatha</string>
   <string name="morphe_music_audio_video_switch_queue_failed">Níorbh fhéidir leaganacha a athrú sa scuaine reatha</string>
   <!-- video.audio.loudness.smartLoudnessPatch -->
-  <string name="morphe_music_smart_loudness_title">Rialú glaoise cliste</string>
-  <string name="morphe_music_smart_loudness_summary">Cuireann Rialú glaoise cliste le menú an seirbhíse chun sprioc glaoise a athrú. Níl aon effekt aige nuair a bhíonn sruthú go cainteoir Sonos nó nuair a bhíonn normalú glaoise difrámálta</string>
+  <string name="morphe_music_smart_loudness_title">Rialú cliste ar an airde fuaime</string>
+  <string name="morphe_music_smart_loudness_summary">Cuireann sé rialú cliste ar an leibhéal fuaime le roghchlár an tseinnteora, rud a ligeann duit an spriocleibhéal fuaime a athrú. Ní bhíonn aon éifeacht aige agus ábhar á shruthú chuig cainteoir Sonos, ná nuair a bhíonn gnáthú an leibhéil fuaime díchumasaithe.</string>
   <!-- LKFS is a unit of loudness. %1$d is a negative number. -->
   <string name="morphe_music_smart_loudness_target_value">%1$d LKFS</string>
-  <string name="morphe_music_smart_loudness_target_title">Sprioc glaoise</string>
-  <string name="morphe_music_smart_loudness_max_gain">Uasmhéid buosta</string>
+  <string name="morphe_music_smart_loudness_target_title">Sprioc-airde fuaime</string>
+  <string name="morphe_music_smart_loudness_max_gain">An treisiú uasta</string>
   <string name="morphe_music_smart_loudness_gain_value">+%1$d dB</string>
-  <string name="morphe_music_smart_loudness_gain_warning">Is féidir le buosta os cionn +3 dB distortiún a chruthú. Is é +%1$d dB an uasmhéid buosta i láthair</string>
-  <string name="morphe_music_smart_loudness_auto_limit">Laghaigh distortiún go huathoibríoch</string>
-  <string name="morphe_music_smart_loudness_auto_limit_summary">Cuireann sé teorainn ar an mbuosta go +2 dB. Caithfear dearbhú ar aon mbuosta níos airde gan é seo</string>
-  <string name="morphe_music_smart_loudness_confirm_gain">Buosta rianta ciúine go dtí +%1$d dB? Tá cnámha láidre giorraithe agus cuireann Crossfade teorainn ar rianta a overlapíonn, ach is féidir leis an bhfuaim fós clip agus distortiún a chruthú.</string>
+  <string name="morphe_music_smart_loudness_gain_warning">D’fhéadfadh saobhadh tarlú má ardaítear os cionn +3 dB é. Is é +%1$d dB an t-uasardú reatha.</string>
+  <string name="morphe_music_smart_loudness_auto_limit">Laghdaigh saobhadh go huathoibríoch</string>
+  <string name="morphe_music_smart_loudness_auto_limit_summary">Cuireann sé teorainn leis an treisiú go +2 dB. Má theastaíonn treisiú níos airde ná sin, ní mór é sin a dheimhniú.</string>
+  <string name="morphe_music_smart_loudness_confirm_gain">An méadóidh tú rianta ciúine suas go dtí +%1$d dB? Déantar codanna arda a chomhbhrú agus cuireann Crossfade teorainn le rianta forluiteacha, ach is féidir leis an bhfuaim bearradh agus saobhadh a dhéanamh fós.</string>
 </resources>

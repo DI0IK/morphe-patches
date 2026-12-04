@@ -668,6 +668,7 @@ Second \"item\" text"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Суреттегі сурет режимінде субтитрлерді көрсету</string>
   <string name="morphe_copy_transcript_title">Транскриптты көшіру</string>
+  <string name="morphe_copy_transcript_summary">Транскрипция панеліне панель ашылған тілдегі транскрипцияны көшіретін батырманы қосады. Бір көшірменің параметрлерін және тілін өзгерту үшін батырманы ұзақ басыңыз</string>
   <string name="morphe_copy_transcript_copied">Транскрипт буферге көшірілді</string>
   <string name="morphe_copy_transcript_empty">Транскрипт қолжетімді емес</string>
   <string name="morphe_copy_transcript_error">Транскриптті көшіру мүмкін болмады</string>
@@ -678,6 +679,7 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_chapters_title">Тарауларды қосу</string>
   <string name="morphe_copy_transcript_chapters_summary">Көшірілген транскриптте әрбір тараудың жолдарынан бұрын оның тақырыбы болады</string>
   <string name="morphe_copy_transcript_language_title">Тіл</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (автоматты түрде жасалған)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Таңдаулы субтитр тілі</string>
   <string name="morphe_preferred_caption_language_summary">Әр бейне үшін субтитр тілін автоматты түрде таңдайды</string>

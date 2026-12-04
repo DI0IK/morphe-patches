@@ -668,6 +668,7 @@ För att komma åt Inställningar, aktivera knappen Inställningar via Navigerin
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Visa bild-i-bild-undertexter</string>
   <string name="morphe_copy_transcript_title">Kopiera transkription</string>
+  <string name="morphe_copy_transcript_summary">Lägger till en knapp i transkriptionspanelen som kopierar transkriptionen på det språk som panelen öppnas med. Håll knappen nedtryckt för att ändra alternativ och språk för en kopia</string>
   <string name="morphe_copy_transcript_copied">Transkriptionen kopierades till urklipp</string>
   <string name="morphe_copy_transcript_empty">Ingen transkription tillgänglig</string>
   <string name="morphe_copy_transcript_error">Kunde inte kopiera transkriptionen</string>
@@ -677,6 +678,8 @@ För att komma åt Inställningar, aktivera knappen Inställningar via Navigerin
   <string name="morphe_copy_transcript_timestamps_summary">Varje rad i en kopierad transkription börjar med sin tidstämpel</string>
   <string name="morphe_copy_transcript_chapters_title">Inkludera kapitel</string>
   <string name="morphe_copy_transcript_chapters_summary">En kopierad transkription har titeln för varje kapitel före dess rader</string>
+  <string name="morphe_copy_transcript_language_title">Språk</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (automatiskt genererad)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Föredraget språk för undertexter</string>
   <string name="morphe_preferred_caption_language_summary">Väljer automatiskt ett språk för undertexter för varje video</string>

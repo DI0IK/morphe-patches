@@ -668,6 +668,7 @@ A Beállítások eléréséhez aktiválja a Beállítások gombot a Navigáció 
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Feliratok megjelenítése kép a képben módban</string>
   <string name="morphe_copy_transcript_title">Átirat másolása</string>
+  <string name="morphe_copy_transcript_summary">Hozzáad egy gombot a transzkripciós panelhez, amely lemásolja a transzkripciót abban a nyelven, amelyben a panel megnyílik. Tartsa hosszan a gombot a beállítások és egyetlen példány nyelvének módosításához</string>
   <string name="morphe_copy_transcript_copied">Az átirat másolva a vágólapra</string>
   <string name="morphe_copy_transcript_empty">Nincs elérhető átirat</string>
   <string name="morphe_copy_transcript_error">Nem sikerült kimásolni az átiratot</string>
@@ -677,6 +678,8 @@ A Beállítások eléréséhez aktiválja a Beállítások gombot a Navigáció 
   <string name="morphe_copy_transcript_timestamps_summary">A másolt átirathoz minden sor időbélyegzővel kezdődik</string>
   <string name="morphe_copy_transcript_chapters_title">Fejezetek beinclusionálása</string>
   <string name="morphe_copy_transcript_chapters_summary">A másolt átirathoz minden fejezet címe szerepel a sorok előtt</string>
+  <string name="morphe_copy_transcript_language_title">Nyelv</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (automatikusan generálva)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Preferált feliratnyelv</string>
   <string name="morphe_preferred_caption_language_summary">Automatikusan választ feliratnyelvet minden videóhoz</string>

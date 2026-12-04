@@ -668,6 +668,7 @@ Da biste pristupili podešavanjima, omogućite dugme za podešavanja putem Navig
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Prikaži titlove u slici-u-slici</string>
   <string name="morphe_copy_transcript_title">Kopiraj transkript</string>
+  <string name="morphe_copy_transcript_summary">Dodaje dugme u panel transkripta koje kopira transkript na jeziku na kojem se panel otvara. Dugim pritiskom na dugme promenite opcije i jezik jedne kopije</string>
   <string name="morphe_copy_transcript_copied">Transkript je kopiran u međuspremnik</string>
   <string name="morphe_copy_transcript_empty">Nema dostupnog transkripta</string>
   <string name="morphe_copy_transcript_error">Nije bilo moguće kopirati transkript</string>
@@ -677,6 +678,8 @@ Da biste pristupili podešavanjima, omogućite dugme za podešavanja putem Navig
   <string name="morphe_copy_transcript_timestamps_summary">Svaki red kopiranog transkripta počinje svojim vremenskim oznakaom</string>
   <string name="morphe_copy_transcript_chapters_title">Uključi poglavlja</string>
   <string name="morphe_copy_transcript_chapters_summary">Kopirani transkript ima naslov svakog poglavlja pre njegovih redova</string>
+  <string name="morphe_copy_transcript_language_title">Jezik</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (automatski generisano)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Preferirani jezik titlova</string>
   <string name="morphe_preferred_caption_language_summary">Automatski bira jezik titlova za svaki video</string>

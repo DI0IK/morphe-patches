@@ -680,6 +680,7 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_chapters_title">تضمين الفصول</string>
   <string name="morphe_copy_transcript_chapters_summary">يحتوي النص المنسوخ على عنوان كل فصل قبل أسطره</string>
   <string name="morphe_copy_transcript_language_title">اللغة</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (تم إنشاؤه تلقائيًا)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">لغة الترجمة المفضلة</string>
   <string name="morphe_preferred_caption_language_summary">يختار تلقائيًا لغة الترجمة لكل فيديو</string>

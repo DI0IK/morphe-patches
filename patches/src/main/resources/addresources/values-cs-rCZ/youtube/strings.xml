@@ -668,6 +668,7 @@ Pro přístup k Nastavení povolte tlačítko Nastavení přes Navigace → Nás
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Zobrazovat titulky v režimu obraz v obraze</string>
   <string name="morphe_copy_transcript_title">Kopírovat přepis</string>
+  <string name="morphe_copy_transcript_summary">Přidá do panelu přepisu tlačítko, které zkopíruje přepis v jazyce, ve kterém se panel otevře. Dlouhým stisknutím tlačítka změníte možnosti a jazyk jedné kopie</string>
   <string name="morphe_copy_transcript_copied">Přepis byl zkopírován do schránky</string>
   <string name="morphe_copy_transcript_empty">Žádný přepis k dispozici</string>
   <string name="morphe_copy_transcript_error">Nepodařilo se zkopírovat přepis</string>
@@ -678,6 +679,7 @@ Pro přístup k Nastavení povolte tlačítko Nastavení přes Navigace → Nás
   <string name="morphe_copy_transcript_chapters_title">Zahrnout kapitoly</string>
   <string name="morphe_copy_transcript_chapters_summary">Zkopírovaný přepis obsahuje název každé kapitoly před jejími řádky</string>
   <string name="morphe_copy_transcript_language_title">Jazyk</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (automaticky vygenerovano)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Preferovaný jazyk titulků</string>
   <string name="morphe_preferred_caption_language_summary">Automaticky vybírá jazyk titulků pro každé video</string>

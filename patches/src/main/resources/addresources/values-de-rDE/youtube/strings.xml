@@ -668,6 +668,7 @@ Um auf die Einstellungen zuzugreifen, aktiviere den Einstellungen-Button über N
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Untertitel im Bild-im-Bild-Modus anzeigen</string>
   <string name="morphe_copy_transcript_title">Transkript kopieren</string>
+  <string name="morphe_copy_transcript_summary">Fügt dem Transkript-Panel eine Schaltfläche hinzu, die das Transkript in der Sprache kopiert, in der das Panel geöffnet wird. Halten Sie die Schaltfläche gedrückt, um die Optionen und die Sprache einer einzelnen Kopie zu ändern</string>
   <string name="morphe_copy_transcript_copied">Transkript in Zwischenablage kopiert</string>
   <string name="morphe_copy_transcript_empty">Kein Transkript verfügbar</string>
   <string name="morphe_copy_transcript_error">Transkript konnte nicht kopiert werden</string>
@@ -677,6 +678,8 @@ Um auf die Einstellungen zuzugreifen, aktiviere den Einstellungen-Button über N
   <string name="morphe_copy_transcript_timestamps_summary">Jede Zeile eines kopierten Transkripts beginnt mit ihrem Zeitstempel</string>
   <string name="morphe_copy_transcript_chapters_title">Kapitel einschließen</string>
   <string name="morphe_copy_transcript_chapters_summary">Ein kopiertes Transkript enthält den Titel jedes Kapitels vor den entsprechenden Zeilen</string>
+  <string name="morphe_copy_transcript_language_title">Sprache</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (automatisch generiert)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Bevorzugte Sprache für Untertitel</string>
   <string name="morphe_preferred_caption_language_summary">Wählt automatisch eine Sprache für die Untertitel für jedes Video aus</string>

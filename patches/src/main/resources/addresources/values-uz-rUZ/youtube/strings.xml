@@ -668,6 +668,7 @@ Sozlamalarga kirish uchun Navigation → Toolbar → Show Settings button orqali
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Rasmdagi rasm rejimida subtitrlarni ko\'rsatish</string>
   <string name="morphe_copy_transcript_title">Transcriptni nusxalash</string>
+  <string name="morphe_copy_transcript_summary">Transkript paneliga panel ochilgan tildagi transkriptni nusxalaydigan tugmani qo\'shadi. Nusxa olish variantlari va tilini o\'zgartirish uchun tugmani uzoq bosing</string>
   <string name="morphe_copy_transcript_copied">Transkript buferga nusxalandi</string>
   <string name="morphe_copy_transcript_empty">Transkript mavjud emas</string>
   <string name="morphe_copy_transcript_error">Transkriptni nusxalab bo\'lmadi</string>
@@ -677,6 +678,8 @@ Sozlamalarga kirish uchun Navigation → Toolbar → Show Settings button orqali
   <string name="morphe_copy_transcript_timestamps_summary">Nusxalangan transkriptning har bir qatori vaqti bilan boshlanadi</string>
   <string name="morphe_copy_transcript_chapters_title">Boblarni kiritish</string>
   <string name="morphe_copy_transcript_chapters_summary">Nusxa olingan transkriptda har bir bobning sarlavhasi uning satrlaridan oldin keladi</string>
+  <string name="morphe_copy_transcript_language_title">Til</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (avtomatik yaratilgan)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Afzal ko\'rilgan subtitr tili</string>
   <string name="morphe_preferred_caption_language_summary">Har bir video uchun subtitr tilini avtomatik ravishda tanlaydi</string>

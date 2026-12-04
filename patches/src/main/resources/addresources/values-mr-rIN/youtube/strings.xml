@@ -668,6 +668,7 @@ Second \"item\" text"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">पिक्चर-इन-पिक्चरमध्ये कॅप्शन्स दाखवा</string>
   <string name="morphe_copy_transcript_title">ट्रान्सक्रिप्ट कॉपी करा</string>
+  <string name="morphe_copy_transcript_summary">ट्रान्स्क्रिप्ट पॅनेलमध्ये एक बटण जोडते जे पॅनेल ज्या भाषेत उघडते त्या भाषेतील ट्रान्स्क्रिप्ट कॉपी करते. एका कॉपीचे पर्याय आणि भाषा बदलण्यासाठी बटण दीर्घकाळ दाबा</string>
   <string name="morphe_copy_transcript_copied">ट्रान्स्क्रिप्ट क्लिपबोर्डवर कॉपी केले</string>
   <string name="morphe_copy_transcript_empty">कोणतेही ट्रान्स्क्रिप्ट उपलब्ध नाही</string>
   <string name="morphe_copy_transcript_error">ट्रान्स्क्रिप्ट कॉपी करता आले नाही</string>
@@ -677,6 +678,8 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_timestamps_summary">कॉपी केलेल्या ट्रान्स्क्रिप्टची प्रत्येक ओळ तिच्या वेळेने सुरू होते</string>
   <string name="morphe_copy_transcript_chapters_title">प्रकरणे समाविष्ट करा</string>
   <string name="morphe_copy_transcript_chapters_summary">कॉपी केलेल्या ट्रान्सक्रिप्टमध्ये प्रत्येक प्रकरणाच्या ओळींच्या आधी त्या प्रकरणाचे शीर्षक असते</string>
+  <string name="morphe_copy_transcript_language_title">भाषा</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (स्वयंचलितपणे तयार केलेले)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">पसंतीची कॅप्शन भाषा</string>
   <string name="morphe_preferred_caption_language_summary">प्रत्येक व्हिडिओसाठी कॅप्शनची भाषा आपोआप निवडते</string>

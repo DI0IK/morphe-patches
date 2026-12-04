@@ -679,6 +679,7 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_chapters_title">অধ্যায়গুলো অন্তর্ভুক্ত করুন</string>
   <string name="morphe_copy_transcript_chapters_summary">কপি করা ট্রান্সক্রিপ্টের প্রতিটি লাইনের আগে সংশ্লিষ্ট অধ্যায়ের শিরোনাম থাকে</string>
   <string name="morphe_copy_transcript_language_title">ভাষা</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (স্বয়ংক্রিয়ভাবে তৈরি)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">পছন্দসই ক্যাপশন ভাষা</string>
   <string name="morphe_preferred_caption_language_summary">প্রতিটি ভিডিওর জন্য স্বয়ংক্রিয়ভাবে একটি ক্যাপশন ভাষা নির্বাচন করে</string>

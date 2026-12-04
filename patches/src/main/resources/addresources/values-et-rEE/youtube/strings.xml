@@ -668,6 +668,7 @@ Seadetele ligipääsemiseks luba seadete nupp menüüs: Navigeerimine → Töör
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Kuva altekstid pildis-pildis</string>
   <string name="morphe_copy_transcript_title">Kopeeri transkript</string>
+  <string name="morphe_copy_transcript_summary">Lisab transkripti paneelile nupu, mis kopeerib transkripti selles keeles, milles paneel avaneb. Pikk vajutus nupule muudab ühe kopeerimise valikuid ja keelt</string>
   <string name="morphe_copy_transcript_copied">Transkript kopeeriti lõikelauale</string>
   <string name="morphe_copy_transcript_empty">Transkript pole saadaval</string>
   <string name="morphe_copy_transcript_error">Transkripti ei õnnestunud kopeerida</string>
@@ -677,6 +678,8 @@ Seadetele ligipääsemiseks luba seadete nupp menüüs: Navigeerimine → Töör
   <string name="morphe_copy_transcript_timestamps_summary">Iga kopeeritud transkripti rida algab ajatsähviga</string>
   <string name="morphe_copy_transcript_chapters_title">Lisa peatukid</string>
   <string name="morphe_copy_transcript_chapters_summary">Kopeeritud transkriptil on iga peatuki pealkiri enne selle ride</string>
+  <string name="morphe_copy_transcript_language_title">Keel</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (autoloogitud)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Eelistatud subtiitrite keel</string>
   <string name="morphe_preferred_caption_language_summary">Valib iga video jaoks automaatselt subtiitrite keele</string>

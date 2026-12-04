@@ -668,6 +668,7 @@ Päästäksesi asetuksiin, ota Asetukset-painike käyttöön kohdassa Navigointi
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Näytä tekstitykset kuva kuvassa -tilassa</string>
   <string name="morphe_copy_transcript_title">Kopioi transkriptio</string>
+  <string name="morphe_copy_transcript_summary">Lisää tekstityspaneeliin painikkeen, jolla kopioidaan tekstitys kielellä, jolla paneeli avautuu. Paina painiketta pitkään muuttaaksesi yhden kopion asetuksia ja kieltä</string>
   <string name="morphe_copy_transcript_copied">Tekstitys kopioitu leikepöydälle</string>
   <string name="morphe_copy_transcript_empty">Tekstitystä ei ole saatavilla</string>
   <string name="morphe_copy_transcript_error">Tekstitystä ei voitu kopioida</string>
@@ -677,6 +678,8 @@ Päästäksesi asetuksiin, ota Asetukset-painike käyttöön kohdassa Navigointi
   <string name="morphe_copy_transcript_timestamps_summary">Jokainen kopioidun tekstityksen rivi alkaa aikaleimalla</string>
   <string name="morphe_copy_transcript_chapters_title">Sisällytä luvut</string>
   <string name="morphe_copy_transcript_chapters_summary">Kopioitu tekstivastine sisältää jokaisen luvun otsikon ennen sen rivejä</string>
+  <string name="morphe_copy_transcript_language_title">Kieli</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (automaattisesti luotu)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Ensisijainen tekstityskieli</string>
   <string name="morphe_preferred_caption_language_summary">Valitsee automaattisesti tekstityskielen jokaiselle videolle</string>

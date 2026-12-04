@@ -44,6 +44,7 @@ Second \"item\" text"</string>
   <!-- layout.flair.flairFiltersPatch -->
   <!-- layout.flair.showFlairsInHomeFeedPatch -->
   <!-- layout.fullwidth.fullWidthFeedMediaPatch -->
+  <!-- layout.collapsedheaders.collapsedHeadersPatch -->
   <!-- layout.glassnav.glassNavigationBarPatch -->
   <!-- layout.hidepost.alwaysShowHidePatch -->
   <!-- layout.interactive.hideInteractivePostsPatch -->
@@ -83,6 +84,7 @@ Second \"item\" text"</string>
   <!-- layout.trending.hideTrendingShelvesPatch -->
   <!-- layout.videopip.videoPipPatch -->
   <!-- layout.videosforyou.hideVideosForYouShelfPatch -->
+  <!-- layout.volumekeys.volumeKeyNavigationPatch -->
   <!-- misc.appicon.appIconPatch -->
   <!-- misc.autorefresh.disableHomeFeedAutoRefreshPatch -->
   <!-- misc.collapsedcomments.rememberCollapsedCommentsPatch -->

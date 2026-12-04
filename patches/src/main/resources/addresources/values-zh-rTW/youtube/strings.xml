@@ -666,6 +666,7 @@ Second \"item\" text"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">在畫中畫模式下顯示字幕</string>
   <string name="morphe_copy_transcript_title">複製轉錄稿</string>
+  <string name="morphe_copy_transcript_summary">在逐字稿面板中新增一個按鈕，可複製面板開啟時的語言逐字稿。長按該按鈕可更改單次複製的選項與語言</string>
   <string name="morphe_copy_transcript_copied">逐字稿已複製到剪貼簿</string>
   <string name="morphe_copy_transcript_empty">沒有可用的逐字稿</string>
   <string name="morphe_copy_transcript_error">無法複製逐字稿</string>
@@ -675,6 +676,8 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_timestamps_summary">複製的逐字稿每一行都以其時間開始</string>
   <string name="morphe_copy_transcript_chapters_title">包含章節</string>
   <string name="morphe_copy_transcript_chapters_summary">複製的逐字稿會在每段內容前加上章節標題</string>
+  <string name="morphe_copy_transcript_language_title">語言</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (自動產生)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">偏好的字幕語言</string>
   <string name="morphe_preferred_caption_language_summary">自動選取每個影片的字幕語言。</string>

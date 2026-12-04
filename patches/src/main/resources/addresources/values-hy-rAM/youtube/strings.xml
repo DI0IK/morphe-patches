@@ -679,6 +679,7 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_chapters_title">Ներառել գլուխները</string>
   <string name="morphe_copy_transcript_chapters_summary">Պատճենված տառադարձման մեջ յուրաքանչյուր գլխի վերնագիրը նշված է տողերից առաջ</string>
   <string name="morphe_copy_transcript_language_title">Լեզու</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (ավտոմատ գեներացված)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Ենթագրերի նախընտրելի լեզուն</string>
   <string name="morphe_preferred_caption_language_summary">Ավտոմատ կերպով ընտրում է ենթագրերի լեզուն յուրաքանչյուր տեսանյութի համար</string>

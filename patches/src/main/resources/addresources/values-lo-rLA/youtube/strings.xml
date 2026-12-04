@@ -668,6 +668,7 @@ Second \"item\" text"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">ສະແດງຄຳບັນຍາຍໃນຮູບພາບໃນຮູບພາບ</string>
   <string name="morphe_copy_transcript_title">ຄັດລອກບົດບັນທຶກ</string>
+  <string name="morphe_copy_transcript_summary">ເພີ່ມປຸ່ມລົງໃນແຜງບົດບັນທຶກທີ່ຄັດລອກບົດບັນທຶກໃນພາສາທີ່ແຜງນັ້ນເປີດຂຶ້ນມາ. ກົດປຸ່ມຄ້າງໄວ້ເພື່ອປ່ຽນຕົວເລືອກ ແລະ ພາສາຂອງການຄັດລອກຄັ້ງດຽວ</string>
   <string name="morphe_copy_transcript_copied">ຄັດລອກບົດບັນທຶກໄປຍັງຄລິບບອດແລ້ວ</string>
   <string name="morphe_copy_transcript_empty">ບໍ່ມີບົດບັນທຶກ</string>
   <string name="morphe_copy_transcript_error">ບໍ່ສາມາດຄັດລອກບົດບັນທຶກໄດ້</string>
@@ -677,6 +678,8 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_timestamps_summary">ແຕ່ລະແຖວຂອງບົດບັນທຶກທີ່ຄັດລອກມາຈະເລີ່ມດ້ວຍເວລາຂອງມັນ</string>
   <string name="morphe_copy_transcript_chapters_title">ລວມເອົາບົດ</string>
   <string name="morphe_copy_transcript_chapters_summary">ບົດບັນທຶກທີ່ຄັດລອກມາຈະມີຫົວຂໍ້ຂອງແຕ່ລະບົດຢູ່ກ່ອນແຖວຂອງມັນ</string>
+  <string name="morphe_copy_transcript_language_title">ພາສາ</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (ສ້າງຂຶ້ນໂດຍອັດຕະໂນມັດ)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">ພາສາກຳມະນີທີ່ມັກ</string>
   <string name="morphe_preferred_caption_language_summary">ເລືອກພາສາກຳມະນີສຳລັບແຕ່ລະວິດີໂອໂດຍອັດຕະໂນມັດ</string>

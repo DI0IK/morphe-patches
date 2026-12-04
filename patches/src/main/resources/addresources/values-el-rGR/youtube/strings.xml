@@ -668,6 +668,7 @@ Second \"item\" text"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Εμφάνιση υποτίτλων σε εικόνα μέσα σε εικόνα</string>
   <string name="morphe_copy_transcript_title">Αντιγραφή μεταγραφής</string>
+  <string name="morphe_copy_transcript_summary">Προσθέτει ένα κουμπί στο πάνελ της μεταγραφής που αντιγράφει τη μεταγραφή στη γλώσσα στην οποία ανοίγει το πάνελ. Πατηρήστε παρατεταμένα το κουμπί για να αλλάξετε τις επιλογές και τη γλώσσα μιας αντιγραφής</string>
   <string name="morphe_copy_transcript_copied">Η από renders αντιγράφηκε στο πρόχειρο</string>
   <string name="morphe_copy_transcript_empty">Δεν υπάρχει διαθέσιμη από renders</string>
   <string name="morphe_copy_transcript_error">Δεν ήταν δυνατή η αντιγραφή της από renders</string>
@@ -678,6 +679,7 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_chapters_title">Περίληψη κεφαλαίων</string>
   <string name="morphe_copy_transcript_chapters_summary">Μια αντιγραμμένη απόκριση περιλαμβάνει τον τίτλο κάθε κεφαλαίου πριν από τις γραμμές του</string>
   <string name="morphe_copy_transcript_language_title">Γλώσσα</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (αυτόματη δημιουργία)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Προτιμώμενη γλώσσα υπότιτλων</string>
   <string name="morphe_preferred_caption_language_summary">Επιλέγει αυτόματα μια γλώσσα υπότιτλων για κάθε βίντεο</string>

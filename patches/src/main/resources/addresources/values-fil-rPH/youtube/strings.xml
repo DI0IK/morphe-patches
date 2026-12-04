@@ -668,6 +668,7 @@ Dapat ibigay ang 'Caption cookies'"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Ipakita ang mga caption sa picture-in-picture</string>
   <string name="morphe_copy_transcript_title">Kopyahin ang transcript</string>
+  <string name="morphe_copy_transcript_summary">Nagdaragdag ng button sa transcript panel na kumokopya ng transcript sa wikang ginamit sa pagbubukas ng panel. Long press ang button para baguhin ang mga option at wika ng isang kopya</string>
   <string name="morphe_copy_transcript_copied">Kinopya ang transcript sa clipboard</string>
   <string name="morphe_copy_transcript_empty">Walang magagamit na transcript</string>
   <string name="morphe_copy_transcript_error">Hindi makopya ang transcript</string>
@@ -677,6 +678,8 @@ Dapat ibigay ang 'Caption cookies'"</string>
   <string name="morphe_copy_transcript_timestamps_summary">Ang bawat linya ng kinopyang transcript ay nagsisimula sa oras nito</string>
   <string name="morphe_copy_transcript_chapters_title">Isama ang mga kabanata</string>
   <string name="morphe_copy_transcript_chapters_summary">Ang nakopyang transcript ay may pamagat ng bawat kabanata bago ang mga linya nito</string>
+  <string name="morphe_copy_transcript_language_title">Wika</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (awtomatikong nabuo)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Mas pinapaborang wika ng caption</string>
   <string name="morphe_preferred_caption_language_summary">Awtomatikong pumipili ng wika ng caption para sa bawat video</string>

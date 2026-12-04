@@ -668,6 +668,7 @@ Untuk mengakses Setelan, aktifkan tombol Setelan melalui Navigasi → Bilah Alat
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Tampilkan teks dalam picture-in-picture</string>
   <string name="morphe_copy_transcript_title">Salin transkrip</string>
+  <string name="morphe_copy_transcript_summary">Menambahkan tombol ke panel transkrip yang menyalin transkrip dalam bahasa saat panel dibuka. Tekan lama tombol untuk mengubah opsi dan bahasa satu salinan</string>
   <string name="morphe_copy_transcript_copied">Transkrip disalin ke papan klip</string>
   <string name="morphe_copy_transcript_empty">Tidak ada transkrip yang tersedia</string>
   <string name="morphe_copy_transcript_error">Tidak dapat menyalin transkrip</string>
@@ -678,6 +679,7 @@ Untuk mengakses Setelan, aktifkan tombol Setelan melalui Navigasi → Bilah Alat
   <string name="morphe_copy_transcript_chapters_title">Sertakan bab</string>
   <string name="morphe_copy_transcript_chapters_summary">Transkrip yang disalin memiliki judul setiap bab sebelum barisnya</string>
   <string name="morphe_copy_transcript_language_title">Bahasa</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (dibuat otomatis)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Bahasa teks pilihan</string>
   <string name="morphe_preferred_caption_language_summary">Memilih bahasa teks secara otomatis untuk setiap video</string>

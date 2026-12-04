@@ -668,6 +668,7 @@ Je potrebné poskytnúť 'Cookies pre titulky'"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Zobraziť titulky v režime obraz v obraze</string>
   <string name="morphe_copy_transcript_title">Kopírovať prepis</string>
+  <string name="morphe_copy_transcript_summary">Pridá do panela s prepisom tlačidlo, ktoré skopíruje prepis v jazyku, v ktorom sa panel otvoril. Tlačidlo podržte dlho, aby ste zmenili možnosti a jazyk jednej kópie</string>
   <string name="morphe_copy_transcript_copied">Prepis bol skopírovaný do schránky</string>
   <string name="morphe_copy_transcript_empty">Žiadny prepis nie je k dispozícii</string>
   <string name="morphe_copy_transcript_error">Nepodarilo sa skopírovať prepis</string>
@@ -677,6 +678,8 @@ Je potrebné poskytnúť 'Cookies pre titulky'"</string>
   <string name="morphe_copy_transcript_timestamps_summary">Každý riadok skopírovaného prepisu začína časovým značníkom</string>
   <string name="morphe_copy_transcript_chapters_title">Zahrnúť kapitoly</string>
   <string name="morphe_copy_transcript_chapters_summary">Skopírovaný prepis obsahuje názov každej kapitoly pred jej riadkami</string>
+  <string name="morphe_copy_transcript_language_title">Jazyk</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (automaticky vygenerované)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Preferovaný jazyk titulkov</string>
   <string name="morphe_preferred_caption_language_summary">Automaticky vyberie jazyk titulkov pre každé video</string>

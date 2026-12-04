@@ -54,23 +54,23 @@ Second \"item\" text"</string>
   <string name="morphe_cast_screen_summary">เชื่อมต่อเซสชันการแคสต์ไว้และแคสต์โดยไม่มีโฆษณา</string>
   <string name="morphe_cast_ad_free_cast_menu_title">แสดงอุปกรณ์แคสต์โดยไม่มีโฆษณาในเมนูแคสต์</string>
   <string name="morphe_cast_ad_free_cast_menu_summary">แสดงรายการอุปกรณ์แคสต์ของเครือข่ายนี้เป็นครั้งที่สองในเมนูแคสต์ โดยระบุว่า \"(ไม่มีโฆษณา)\" เมื่อเลือกอุปกรณ์จะเล่นวิดีโอโดยไม่มีโฆษณาผ่านโทรศัพท์เครื่องนี้</string>
-  <string name="morphe_cast_ad_free_casting">กำลัง Cast ไปยัง %s</string>
+  <string name="morphe_cast_ad_free_casting">กำลังแคสต์ไปยัง %s</string>
   <string name="morphe_cast_ad_free_codecs_title">ตัวถอดรหัสวิดีโอ</string>
   <string name="morphe_cast_ad_free_codecs_summary">ตัวถอดรหัสที่ใหม่กว่าจะให้คุณภาพและความละเอียดที่สูงขึ้น แต่อุปกรณ์แคสต์รุ่นเก่าอาจไม่สามารถเล่นได้</string>
   <string name="morphe_cast_ad_free_codecs_entry_h264">H.264 (อุปกรณ์ทั้งหมด, สูงสุด 1080p)</string>
   <string name="morphe_cast_ad_free_codecs_entry_vp9">H.264 และ VP9</string>
   <string name="morphe_cast_ad_free_codecs_entry_av1">H.264, VP9 และ AV1</string>
-  <string name="morphe_cast_ad_free_failed">ไม่สามารถ Cast ไปยัง %s ได้</string>
-  <string name="morphe_cast_ad_free_no_streams">ไม่สามารถ Cast วิดีโอนี้ได้โดยไม่มีโฆษณา และไม่รองรับการสตรีมสด</string>
-  <string name="morphe_cast_ad_free_notification_channel">Cast แบบไม่มีโฆษณา</string>
+  <string name="morphe_cast_ad_free_failed">ไม่สามารถแคสต์ไปยัง %s ได้</string>
+  <string name="morphe_cast_ad_free_no_streams">ไม่สามารถแคสต์วิดีโอนี้ได้โดยไม่มีโฆษณา และไม่รองรับการสตรีมสด</string>
+  <string name="morphe_cast_ad_free_notification_channel">แคสต์แบบไม่มีโฆษณา</string>
   <string name="morphe_cast_ad_free_pause">หยุดชั่วคราว</string>
   <string name="morphe_cast_ad_free_play">เล่น</string>
   <string name="morphe_cast_ad_free_preparing">กำลังเตรียมวิดีโอสำหรับ %s</string>
   <string name="morphe_cast_ad_free_quality_title">คุณภาพวิดีโอ</string>
-  <string name="morphe_cast_ad_free_quality_summary">ส่งคุณภาพสูงสุดไปยังอุปกรณ์ Cast โดยจะเล่นคุณภาพที่ต่ำลงเมื่อเครือข่ายช้า</string>
-  <string name="morphe_cast_ad_free_stop">หยุดการ Cast</string>
-  <string name="morphe_restore_old_cast_behavior_title">คืนค่าพฤติกรรมการ Cast แบบเดิม</string>
-  <string name="morphe_restore_old_cast_behavior_summary">เซสชันการ Cast จะยังคงเชื่อมต่ออยู่เมื่อเลือกวิดีโออื่นหรือปิดเครื่องเล่น ทำให้วิดีโอเล่นต่อไปบนทีวีได้</string>
+  <string name="morphe_cast_ad_free_quality_summary">ส่งคุณภาพสูงสุดไปยังอุปกรณ์แคสต์โดยจะเล่นคุณภาพที่ต่ำลงเมื่อเครือข่ายช้า</string>
+  <string name="morphe_cast_ad_free_stop">หยุดการแคสต์</string>
+  <string name="morphe_restore_old_cast_behavior_title">คืนค่าพฤติกรรมการแคสต์แบบเดิม</string>
+  <string name="morphe_restore_old_cast_behavior_summary">เซสชันการแคสต์จะยังคงเชื่อมต่ออยู่เมื่อเลือกวิดีโออื่นหรือปิดเครื่องเล่น ทำให้วิดีโอเล่นต่อไปบนทีวีได้</string>
   <!-- interaction.channelsearch.channelSearchPatch -->
   <string name="morphe_channel_search_title">ค้นหาในช่อง</string>
   <string name="morphe_channel_search_summary">เพิ่มปุ่มค้นหาที่สองในหน้าช่องเพื่อค้นหาเฉพาะในช่องนั้น</string>
@@ -540,7 +540,7 @@ Second \"item\" text"</string>
   <string name="morphe_hide_download_button_title">ซ่อนปุ่มดาวน์โหลด</string>
   <!-- 'Hype' should be translated using the same localized wording YouTube displays for the button.
           This button usually appears on videos uploaded by the logged-in user. -->
-  <string name="morphe_hide_hype_button_title">ซ่อนปุ่ม Hype</string>
+  <string name="morphe_hide_hype_button_title">ซ่อนปุ่มไฮป์</string>
   <string name="morphe_hide_more_button_title">ซ่อนปุ่มเพิ่มเติม</string>
   <!-- 'Promote' should be translated using the same localized wording YouTube displays for the button. -->
   <string name="morphe_hide_promote_button_title">ซ่อนปุ่มโปรโมต</string>
@@ -668,6 +668,7 @@ Second \"item\" text"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">แสดงคำบรรยายในภาพซ้อนภาพ</string>
   <string name="morphe_copy_transcript_title">คัดลอกข้อความถอดเสียง</string>
+  <string name="morphe_copy_transcript_summary">เพิ่มปุ่มในแผงคำบรรยายเพื่อคัดลอกคำบรรยายในภาษาที่แผงเปิดขึ้นมา กดปุ่มค้างไว้เพื่อเปลี่ยนตัวเลือกและภาษาของการคัดลอกหนึ่งครั้ง</string>
   <string name="morphe_copy_transcript_copied">คัดลอกคำบรรยายไปยังคลิปบอร์ดแล้ว</string>
   <string name="morphe_copy_transcript_empty">ไม่มีคำบรรยายที่ใช้งานได้</string>
   <string name="morphe_copy_transcript_error">ไม่สามารถคัดลอกคำบรรยายได้</string>
@@ -677,6 +678,8 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_timestamps_summary">แต่ละบรรทัดของคำบรรยายที่คัดลอกจะเริ่มต้นด้วยเวลาของบรรทัดนั้น</string>
   <string name="morphe_copy_transcript_chapters_title">รวมบท</string>
   <string name="morphe_copy_transcript_chapters_summary">สคริปต์ที่คัดลอกจะมีชื่อของแต่ละบทอยู่ก่อนบรรทัดข้อความ</string>
+  <string name="morphe_copy_transcript_language_title">ภาษา</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (สร้างขึ้นโดยอัตโนมัติ)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">ภาษาคำบรรยายที่ต้องการ</string>
   <string name="morphe_preferred_caption_language_summary">เลือกภาษาคำบรรยายสำหรับแต่ละวิดีโอโดยอัตโนมัติ</string>
@@ -945,7 +948,7 @@ Second \"item\" text"</string>
   <!-- 'Invite others to message' should be translated using the same localized wording YouTube displays
           for the card in the Messages section at the top of the Notifications tab. -->
   <string name="morphe_hide_invite_to_message_card_title">ซ่อนการ์ด \'เชิญผู้อื่นให้ส่งข้อความ\'</string>
-  <string name="morphe_hide_invite_to_message_card_summary">ซ่อนการ์ดเชิญที่แสดงในส่วนการแจ้งเตือนของแท็บข้อความ</string>
+  <string name="morphe_hide_invite_to_message_card_summary">ซ่อนการ์ดเชิญที่แสดงในส่วนข้อความของแท็บการแจ้งเตือน</string>
   <!-- 'Latest videos' should be translated using the same localized wording YouTube displays for the button.
           This button usually appears in the Home feed for refreshing the feed. -->
   <string name="morphe_hide_latest_videos_button_title">ซ่อนปุ่ม \'วิดีโอล่าสุด\'</string>
@@ -997,7 +1000,7 @@ Second \"item\" text"</string>
 • ไม่ทำงานกับรูปแบบการแสดงผลสำหรับรถยนต์"</string>
   <!-- 'Auto-dubbed', 'Earns commission', 'Hyped', 'New', 'People also watched' and 'You might also like' should be translated using the same localized wording YouTube displays for the label. -->
   <string name="morphe_hide_video_labels_title">ซ่อนป้ายวิดีโอ</string>
-  <string name="morphe_hide_video_labels_summary">ซ่อนป้ายกำกับเช่น \'มีเสียงพากย์อัตโนมัติ\' / \'มีเสียงพากย์\', \'ได้รับค่าคอมมิชชัน\', \'มาแรง\', \'ใหม่\', \'ผู้คนยังรับชม\', \'สินค้า(s)\' และ \'คุณอาจจะชอบ\'</string>
+  <string name="morphe_hide_video_labels_summary">ซ่อนป้ายกำกับเช่น \'มีเสียงพากย์อัตโนมัติ\' / \'มีเสียงพากย์\', \'ได้รับค่าคอมมิชชัน\', \'ถูกไฮป์\', \'ใหม่\', \'ผู้คนยังรับชม\', \'สินค้า\' และ \'คุณอาจจะชอบ\'</string>
   <string name="morphe_hide_video_thumbnail_title">ซ่อนภาพขนาดย่อของวิดีโอ</string>
   <string name="morphe_hide_video_title_title">ซ่อนชื่อวิดีโอ</string>
   <string name="morphe_hide_video_title_summary">ซ่อนชื่อวิดีโอในโหมดเต็มหน้าจอ</string>
@@ -1035,7 +1038,7 @@ Second \"item\" text"</string>
   <string name="morphe_disable_comment_replies_collapse_summary">การแตะที่ความคิดเห็นจะไม่ยุบการตอบกลับหรือเปิดในหน้าแยก และการแตะที่การตอบกลับจะไม่ทำให้ข้อความสั้นลง</string>
   <string name="morphe_hide_comments_by_members_header_title">ซ่อนส่วนหัว \'ความคิดเห็นโดยสมาชิก\'</string>
   <string name="morphe_hide_comments_carousel_title">เปิดใช้งานตัวกรองแคโรเซลความคิดเห็น</string>
-  <string name="morphe_hide_comments_carousel_summary">"• ป้อนคำสำคัญหรือชื่อเต็ม (เช่น Ask, Community, Hype, Listen)
+  <string name="morphe_hide_comments_carousel_summary">"• ป้อนคำสำคัญหรือชื่อเต็ม (เช่น ถาม, ชุมชน, ไฮป์, ฟังเพลง)
 • การซ่อนรายการทั้งหมดจะซ่อนส่วนความคิดเห็นทั้งหมด"</string>
   <string name="morphe_hide_comments_carousel_filter_strings_title">ตัวกรองแคโรเซลความคิดเห็น</string>
   <string name="morphe_hide_comments_carousel_filter_strings_summary">ป้อนชื่อแคโรเซลความคิดเห็นเพื่อกรอง โดยคั่นด้วยบรรทัดใหม่</string>
@@ -1065,7 +1068,7 @@ Second \"item\" text"</string>
   <string name="morphe_hide_explore_button_title">ซ่อนปุ่ม \'สำรวจ\'</string>
   <string name="morphe_hide_fashion_menu_title">ซ่อนเมนู \'แฟชั่น &amp; ความงาม\'</string>
   <string name="morphe_hide_gaming_menu_title">ซ่อนเมนูเกม</string>
-  <string name="morphe_hide_hype_menu_title">ซ่อนเมนู Hype</string>
+  <string name="morphe_hide_hype_menu_title">ซ่อนเมนูไฮป์</string>
   <string name="morphe_hide_learning_menu_title">ซ่อนเมนูการเรียนรู้</string>
   <string name="morphe_hide_live_menu_title">ซ่อนเมนูไลฟ์สด</string>
   <string name="morphe_hide_memberships_menu_title">ซ่อนเมนูสมาชิก</string>
@@ -1103,7 +1106,7 @@ Second \"item\" text"</string>
   <string name="morphe_hide_featured_videos_section_title">ซ่อนส่วน \'วิดีโอที่แนะนำ\'</string>
   <string name="morphe_hide_hashtag_section_title">ซ่อนส่วนแฮชแท็ก</string>
   <string name="morphe_hide_how_this_was_made_section_title">ซ่อนส่วน \'เนื้อหานี้สร้างขึ้นอย่างไร\'</string>
-  <string name="morphe_hide_hype_points_title">ซ่อนคะแนน Hype</string>
+  <string name="morphe_hide_hype_points_title">ซ่อนคะแนนไฮป์</string>
   <string name="morphe_hide_info_cards_section_title">ซ่อนส่วน Info cards</string>
   <string name="morphe_hide_key_concepts_section_title">ซ่อนส่วน \'แนวคิดหลัก\'</string>
   <string name="morphe_hide_quizzes_section_title">ซ่อนส่วน \'แบบทดสอบ\'</string>
@@ -1341,8 +1344,8 @@ Second \"item\" text"</string>
   <string name="morphe_miniplayer_disable_resuming_title">ปิดใช้งานการกลับมาเล่นต่อของมินิเพลเยอร์</string>
   <string name="morphe_miniplayer_disable_resuming_summary">ปิดใช้งานเครื่องเล่นขนาดเล็ก \'ดูต่อ\' ซึ่งเป็นคุณสมบัติพิเศษสำหรับ YouTube Premium ที่ปรากฏขึ้นเมื่อเริ่มต้นแอป</string>
   <string name="morphe_miniplayer_disable_rounded_corners_title">ปิดใช้งานมุมโค้งมน</string>
-  <string name="morphe_miniplayer_docked_title">เครื่องเล่นย่อขนาดแบบยึด</string>
-  <string name="morphe_miniplayer_docked_summary">ยึดเครื่องเล่นย่อขนาดเข้ากับแถบนำทางและด้านข้างของหน้าจอ แทนที่จะลอยอยู่เหนือสิ่งเหล่านั้น</string>
+  <string name="morphe_miniplayer_docked_title">มินิเพลเยอร์ขนาดแบบยึด</string>
+  <string name="morphe_miniplayer_docked_summary">ยึดมินิเพลเยอร์ขนาดเข้ากับแถบนำทางและด้านข้างของหน้าจอ แทนที่จะลอยอยู่เหนือสิ่งเหล่านั้น</string>
   <string name="morphe_miniplayer_glass_title">มินิเพลเยอร์แบบกระจก</string>
   <string name="morphe_miniplayer_glass_summary">แสดงมินิเพลเยอร์เป็นกระจกโปร่งแสงพร้อมมุมมน เช่นเดียวกับแถบนำทางแบบกระจก จำเป็นต้องใช้แถบนำทางแบบกระจก</string>
   <string name="morphe_miniplayer_hide_overlay_buttons_title">ซ่อนปุ่มซ้อนทับ</string>
@@ -1355,12 +1358,12 @@ Second \"item\" text"</string>
   <string name="morphe_miniplayer_snap_to_sides_title">ยึดติดกับด้านที่ใกล้ที่สุด</string>
   <string name="morphe_miniplayer_snap_to_sides_summary">ทำให้มินิเพลเยอร์อยู่ในระดับความสูงที่ถูกวางไว้ และยึดติดเฉพาะขอบซ้ายหรือขวา แทนที่จะเป็นมุมที่ใกล้ที่สุด</string>
   <string name="morphe_miniplayer_swipe_up_expand_title">ขยายด้วยการปัดขึ้น</string>
-  <string name="morphe_miniplayer_swipe_up_expand_summary">การปัดเครื่องเล่นย่อขนาดขึ้นจะขยายเครื่องเล่น แทนที่จะเป็นการย้ายเครื่องเล่นย่อขนาดไปที่ด้านบนของหน้าจอ</string>
+  <string name="morphe_miniplayer_swipe_up_expand_summary">การปัดมินิเพลเยอร์ขึ้นจะขยายเครื่องเล่น แทนที่จะเป็นการย้ายเครื่องเล่นย่อขนาดไปที่ด้านบนของหน้าจอ</string>
   <string name="morphe_miniplayer_type_title">ประเภทของมินิเพลเยอร์</string>
-  <string name="morphe_miniplayer_type_entry_0">ปิดการใช้งานอยู่</string>
+  <string name="morphe_miniplayer_type_entry_0">ปิดใช้งาน</string>
   <string name="morphe_miniplayer_type_entry_1">ค่าเริ่มต้น</string>
-  <string name="morphe_miniplayer_type_entry_2">น้อยที่สุด</string>
-  <string name="morphe_miniplayer_type_entry_3">มินิมอล 2</string>
+  <string name="morphe_miniplayer_type_entry_2">เรียบง่าย</string>
+  <string name="morphe_miniplayer_type_entry_3">เรียบง่าย 2</string>
   <string name="morphe_miniplayer_type_entry_5">ทันสมัย 1</string>
   <string name="morphe_miniplayer_type_entry_6">ทันสมัย 2</string>
   <string name="morphe_miniplayer_type_entry_7">ทันสมัย 3</string>

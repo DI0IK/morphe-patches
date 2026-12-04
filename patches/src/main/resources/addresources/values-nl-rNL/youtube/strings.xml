@@ -668,6 +668,7 @@ Om toegang te krijgen tot Instellingen, schakel de Instellingen-knop in via Navi
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Bijschriften weergeven in picture-in-picture</string>
   <string name="morphe_copy_transcript_title">Transcript kopiëren</string>
+  <string name="morphe_copy_transcript_summary">Voegt een knop toe aan het transcriptiepaneel waarmee het transcript in de taal waarin het paneel wordt geopend, kan worden gekopieerd. Houd de knop lang ingedrukt om de opties en de taal van één kopie te wijzigen</string>
   <string name="morphe_copy_transcript_copied">Transcript gekopieerd naar klembord</string>
   <string name="morphe_copy_transcript_empty">Geen transcript beschikbaar</string>
   <string name="morphe_copy_transcript_error">Transcript kon niet worden gekopieerd</string>
@@ -677,6 +678,8 @@ Om toegang te krijgen tot Instellingen, schakel de Instellingen-knop in via Navi
   <string name="morphe_copy_transcript_timestamps_summary">Elke regel van een gekopieerd transcript begint met de tijdstempel</string>
   <string name="morphe_copy_transcript_chapters_title">Hoofdstukken opnemen</string>
   <string name="morphe_copy_transcript_chapters_summary">Een gekopieerd transcript bevat de titel van elk hoofdstuk voor de bijbehorende regels</string>
+  <string name="morphe_copy_transcript_language_title">Taal</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (automatisch gegenereerd)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Voorkeurstaal voor ondertiteling</string>
   <string name="morphe_preferred_caption_language_summary">Selecteert automatisch een taal voor ondertiteling voor elke video</string>

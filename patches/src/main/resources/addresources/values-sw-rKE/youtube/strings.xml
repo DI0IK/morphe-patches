@@ -668,6 +668,7 @@ Ili kufikia Mipangilio, wezesha kitufe cha Mipangilio kupitia Urambazaji → Cho
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">Onyesha maelezo ya maandishi katika picha-ndani-ya-picha</string>
   <string name="morphe_copy_transcript_title">Nakili nakala ya maandishi</string>
+  <string name="morphe_copy_transcript_summary">Huongeza kitufe kwenye paneli ya nakala ambayo hunakili nakala katika lugha ambayo paneli hufunguliwa nayo. Bonyeza kitufe kwa muda mrefu ili kubadilisha chaguzi na lugha ya nakala moja</string>
   <string name="morphe_copy_transcript_copied">Nakala ya maandishi imenakiliwa kwenye ubao wa kunakili</string>
   <string name="morphe_copy_transcript_empty">Hakuna nakala ya maandishi inayopatikana</string>
   <string name="morphe_copy_transcript_error">Hakuwezekana kunakili nakala ya maandishi</string>
@@ -677,6 +678,8 @@ Ili kufikia Mipangilio, wezesha kitufe cha Mipangilio kupitia Urambazaji → Cho
   <string name="morphe_copy_transcript_timestamps_summary">Kila mstari wa nakala ya maandishi iliyonakiliwa huanza na muda wake</string>
   <string name="morphe_copy_transcript_chapters_title">Jumuisha sura</string>
   <string name="morphe_copy_transcript_chapters_summary">Nakala ya maandishi iliyanakiliwa ina kichwa cha kila sura kabla ya mistari yake</string>
+  <string name="morphe_copy_transcript_language_title">Lugha</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (imeundwa kiotomatiki)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">Lugha ya maelezo inayopendelewa</string>
   <string name="morphe_preferred_caption_language_summary">Huchagua lugha ya maelezo kiotomatiki kwa kila video</string>

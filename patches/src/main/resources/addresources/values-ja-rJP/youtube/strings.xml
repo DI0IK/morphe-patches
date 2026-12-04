@@ -668,6 +668,7 @@ Second \"item\" text"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">ピクチャー イン ピクチャーに字幕を表示</string>
   <string name="morphe_copy_transcript_title">文字起こしをコピー</string>
+  <string name="morphe_copy_transcript_summary">書き起こしパネルに、パネルが開いた時の言語で書き起こしをコピーするボタンを追加します。ボタンを長押しすると、コピーのオプションと言語を変更できます</string>
   <string name="morphe_copy_transcript_copied">文字起こしをクリップボードにコピーしました</string>
   <string name="morphe_copy_transcript_empty">利用可能な文字起こしはありません</string>
   <string name="morphe_copy_transcript_error">文字起こしをコピーできませんでした</string>
@@ -678,6 +679,7 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_chapters_title">チャプターを含める</string>
   <string name="morphe_copy_transcript_chapters_summary">コピーされた文字起こしには、各行の前にチャプターのタイトルが表示されます</string>
   <string name="morphe_copy_transcript_language_title">言語</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (自動生成)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">字幕の優先言語</string>
   <string name="morphe_preferred_caption_language_summary">動画ごとに字幕言語を自動的に選択します</string>

@@ -144,6 +144,9 @@ Second \"item\" text"</string>
   <!-- layout.fullwidth.fullWidthFeedMediaPatch -->
   <string name="morphe_full_width_feed_media_title">Viso pločio srauto medija</string>
   <string name="morphe_full_width_feed_media_summary">Rodo paveikslėlius ir vaizdo įrašus nuo krašto iki krašto sraute ir įrašo išsamiame rodinyje, be šoninių tarpų ir užapvalintų kampų</string>
+  <!-- layout.collapsedheaders.collapsedHeadersPatch -->
+  <string name="morphe_collapsed_page_headers_title">Sutraukti puslapio antraštes</string>
+  <string name="morphe_collapsed_page_headers_summary">Bendruomenės, pasirinkti feed\'ai ir profiliai atsidaro su į viršutinį juostą sutraukta antrašte. Norėdami ją pamatyti, ritink aukštyn</string>
   <!-- layout.glassnav.glassNavigationBarPatch -->
   <string name="morphe_glass_navigation_bar_screen_summary_on">Įjungta</string>
   <string name="morphe_glass_navigation_bar_screen_summary_off">Išjungta</string>
@@ -369,6 +372,8 @@ Second \"item\" text"</string>
   <!-- layout.sidebar.customFeedsSidebarRowPatch -->
   <string name="morphe_custom_feeds_sidebar_row_title">Rodyti pasirinktus naujienų srautus atskiroje eilutėje</string>
   <string name="morphe_custom_feeds_sidebar_row_summary">Perkelia pasirinktus naujienų srautus iš bendruomenių į atskirą eilutę virš \"Mėgiamų\"</string>
+  <string name="morphe_custom_feeds_sidebar_section_title">Rodyti pranimate feeds kaip atskirą skiltį</string>
+  <string name="morphe_custom_feeds_sidebar_section_summary">Perkelia pranimate feeds iš bendruomenių į atskirą išskleidžiamą skiltį virš \"Mėgiamų\", kur kiekviena jūsų pranimate feed užima vieną eilutę. Atidarykite pranimate feeds vieną kartą, kad užpildytumėte sąrašą</string>
   <!-- layout.sidebar.hideSidebarComponentsPatch -->
   <string name="morphe_hide_about_shelf_title">Paslepti Apie lentyną</string>
   <string name="morphe_hide_discover_communities_shelf_title">Paslepti lentyną „Atrasti bendruomenes“</string>
@@ -383,6 +388,8 @@ Second \"item\" text"</string>
   <string name="morphe_settings_in_sidebar_title">Rodyti \"Morphe\" nustatymus</string>
   <string name="morphe_settings_in_sidebar_summary">Rodyti \"Morphe\" nustatymus šoninio meniu viršuje</string>
   <!-- layout.sidepanel.postSidePanelPatch -->
+  <string name="morphe_post_bottom_sheet_title">Įrašo apatinis langas</string>
+  <string name="morphe_post_bottom_sheet_summary"> siauresniuose ekranuose įrašai atsidaro langame virš naujienų srautės. Norėdami uždaryti, braukite žemyn įrašo viršuje arba bakstelėkite naujienų srautę</string>
   <string name="morphe_post_side_panel_title">Įrašo šoninis skiltelis</string>
   <string name="morphe_post_side_panel_summary">Plačiuose planšetečių ekranuose įrašai atsidaro skiltelyje šalia naujienų srauto</string>
   <string name="morphe_post_side_panel_dim_title">Srauto prigęsinimas</string>
@@ -498,6 +505,9 @@ Programėlėje šios funkcijos įjungti nebebus galima. Galima atkurti tik išva
   <string name="morphe_video_background_pause">Pristabdyti</string>
   <!-- layout.videosforyou.hideVideosForYouShelfPatch -->
   <string name="morphe_hide_videos_for_you_shelf_title">Slėpti „Vaizdo įrašai jums“ sekciją</string>
+  <!-- layout.volumekeys.volumeKeyNavigationPatch -->
+  <string name="morphe_volume_key_navigation_title">Garsumo klavišų navigacija</string>
+  <string name="morphe_volume_key_navigation_summary">Ties srautais garsumo mažinimo klavišas nukreipia į kitą įrašą, o garsumo didinimo – į ankstesnį. Įrašo puslapyje klavišai leidžia šoktelėti tarp pagrindinių komentarų ir keisti garsumą atkuriant garsą arba vaizdo įrašą</string>
   <!-- misc.appicon.appIconPatch -->
   <string name="morphe_app_icon_choose_title">Pasirinkite programos piktogramą</string>
   <string name="morphe_app_icon_default">Numatytasis</string>

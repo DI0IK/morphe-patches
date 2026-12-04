@@ -668,6 +668,7 @@ Second \"item\" text"</string>
   <!-- layout.captions.copyTranscriptPatch -->
   <string name="morphe_captions_in_pip_title">在画中画模式下显示字幕</string>
   <string name="morphe_copy_transcript_title">复制文字记录</string>
+  <string name="morphe_copy_transcript_summary">在转录面板中添加一个按钮，用于复制面板打开时所用语言的转录内容。长按该按钮可更改单次复制的选项和语言</string>
   <string name="morphe_copy_transcript_copied">转录文本已复制到剪贴板</string>
   <string name="morphe_copy_transcript_empty">没有可用的转录文本</string>
   <string name="morphe_copy_transcript_error">无法复制转录文本</string>
@@ -678,6 +679,7 @@ Second \"item\" text"</string>
   <string name="morphe_copy_transcript_chapters_title">包含章节</string>
   <string name="morphe_copy_transcript_chapters_summary">复制的转录文本在每行内容之前包含每个章节的标题</string>
   <string name="morphe_copy_transcript_language_title">语言</string>
+  <string name="morphe_copy_transcript_auto_generated">%s (自动生成)</string>
   <!-- layout.captions.preferredCaptionLanguagePatch -->
   <string name="morphe_preferred_caption_language_title">首选字幕语言</string>
   <string name="morphe_preferred_caption_language_summary">为每个视频自动选择字幕语言</string>
