@@ -12,6 +12,7 @@ import org.json.JSONObject;
 
 import java.io.OutputStream;
 import java.net.HttpURLConnection;
+import java.net.URL;
 import java.nio.charset.StandardCharsets;
 
 import app.morphe.extension.music.patches.scrobbling.ScrobbleManager;
@@ -22,9 +23,42 @@ import app.morphe.extension.shared.requests.Requester;
 
 @SuppressWarnings("unused")
 public class ListenBrainz {
-    private static final String BASE_URL = "https://api.listenbrainz.org/";
+    public static final String DEFAULT_BASE_URL = "https://api.listenbrainz.org/";
     private static final String USER_AGENT = "Morphe/" + Utils.getPatchesReleaseVersion() + " (YTMusic/" + Utils.getAppVersionName() + ")";
     private static final String CLIENT_VERSION = Utils.getPatchesReleaseVersion();
+
+    /**
+     * Returns the configured ListenBrainz API base URL, normalized with a trailing slash.
+     */
+    public static String getBaseUrl() {
+        String configured = Settings.LISTENBRAINZ_ENDPOINT_URL.get().trim();
+        if (configured.isEmpty()) {
+            return DEFAULT_BASE_URL;
+        }
+        return configured.endsWith("/") ? configured : configured + "/";
+    }
+
+    /**
+     * Validates that the provided endpoint URL is a valid HTTP or HTTPS URL with a host.
+     */
+    public static boolean isValidEndpointUrl(String url) {
+        if (url == null) {
+            return false;
+        }
+        String trimmed = url.trim();
+        if (trimmed.isEmpty()) {
+            return false;
+        }
+        try {
+            URL parsed = new URL(trimmed);
+            String protocol = parsed.getProtocol();
+            String host = parsed.getHost();
+            return ("http".equalsIgnoreCase(protocol) || "https".equalsIgnoreCase(protocol))
+                    && host != null && !host.isBlank();
+        } catch (Exception ex) {
+            return false;
+        }
+    }
     
     public static class TokenValidation {
         public boolean valid;
@@ -41,7 +75,7 @@ public class ListenBrainz {
         if (token == null || token.isBlank()) {
             throw new IllegalArgumentException("User token is missing or blank");
         }
-        HttpURLConnection conn = Requester.openConnection(BASE_URL + "1/validate-token");
+        HttpURLConnection conn = Requester.openConnection(getBaseUrl() + "1/validate-token");
         conn.setRequestMethod("GET");
         conn.setRequestProperty("User-Agent", USER_AGENT);
         conn.setRequestProperty("Authorization", "Token " + token);
@@ -158,7 +192,7 @@ public class ListenBrainz {
         Utils.verifyOffMainThread();
         byte[] jsonBodyBytes = jsonBody.getBytes(StandardCharsets.UTF_8);
 
-        HttpURLConnection conn = Requester.openConnection(BASE_URL + path);
+        HttpURLConnection conn = Requester.openConnection(getBaseUrl() + path);
         conn.setRequestMethod("POST");
         conn.setRequestProperty("User-Agent", USER_AGENT);
         conn.setRequestProperty("Authorization", "Token " + token);

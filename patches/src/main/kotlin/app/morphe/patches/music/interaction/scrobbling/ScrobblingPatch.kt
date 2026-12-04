@@ -61,6 +61,11 @@ val scrobblingPatch = patch(
                         tag = "app.morphe.extension.music.settings.preference.ListenBrainzTokenPreference",
                         selectable = true
                     ),
+                    TextPreference(
+                        key = "morphe_music_listenbrainz_endpoint_url",
+                        tag = "app.morphe.extension.music.settings.preference.ListenBrainzEndpointPreference",
+                        hintKey = "morphe_music_listenbrainz_endpoint_url_hint"
+                    ),
                     SwitchPreference(
                         key = "morphe_music_listenbrainz_now_playing",
                         titleKey = "morphe_music_scrobbling_now_playing_title"
